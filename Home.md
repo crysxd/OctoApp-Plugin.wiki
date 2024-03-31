@@ -1,4 +1,4 @@
-## ### Welcome to the OctoApp-Plugin wiki!
+## Welcome to the OctoApp-Plugin wiki!
 
 The OctoApp plugin is an optional addition to the app to enhance the communication between the app and your printer. 
 
