@@ -33,7 +33,7 @@ Creality might release a firmware with root access in the future, please make su
 Please install the pre-rooted firmware following this video guide:  
 https://www.youtube.com/watch?v=cQAKxl-rnOE
 
-The firmware for the Nebula Pad can be found [here](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa1luWDBfcEN2MzRLb2hEOGtwYTdjaWlueG1Zd3xBQ3Jtc0ttZUYxLXFXQjRnTGpaWXZqVUoxT2xXMnNYenpKSVBTb3R3a1ZCTlJFTldwZFgwMGRBckJjU1JnQkI1dzIyQ3lKWmFVaTZqTzR3eTV3cFNPYUJjS29UY09WanFyV2tTc0ppUlB1VEpqckR1bVdKQTgwMA&q=https%3A%2F%2Fopenk1.org%2Fcfw%2FNEBULA-destinal-cfw-0.5-ota_img_V5.1.0.23.img&v=cQAKxl-rnOE):  
+The firmware for the Nebula Pad can be found [here](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa1luWDBfcEN2MzRLb2hEOGtwYTdjaWlueG1Zd3xBQ3Jtc0ttZUYxLXFXQjRnTGpaWXZqVUoxT2xXMnNYenpKSVBTb3R3a1ZCTlJFTldwZFgwMGRBckJjU1JnQkI1dzIyQ3lKWmFVaTZqTzR3eTV3cFNPYUJjS29UY09WanFyV2tTc0ppUlB1VEpqckR1bVdKQTgwMA&q=https%3A%2F%2Fopenk1.org%2Fcfw%2FNEBULA-destinal-cfw-0.5-ota_img_V5.1.0.23.img&v=cQAKxl-rnOE). 
 
 Creality might release a firmware with root access in the future, please make sure to research the latest approach.
 
