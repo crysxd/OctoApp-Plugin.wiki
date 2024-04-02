@@ -62,3 +62,14 @@ Now that the K1 Helper Script is up and running, perform following steps:
 # 5. Connect the app
 Well, not much to do! Next time you use OctoApp the app will register with the plugin automatically and will receive notifications moving forward. If the app doesn't connect to the plugin for 14 days, the plugin will automatically remove the app...until the app registers itself again automatically.
 
+----
+# Appendix: Manual installation
+If you do not want to use the Helper Script, complete step 1 and 2, then run the following:
+
+* `cd /usr/data`
+* `git clone https://github.com/crysxd/OctoApp-Plugin octoapp`
+* `cd octoapp`
+* `./install.sh  <-- sh ./install.sh results in file not found, ./install.sh works`
+
+
+
