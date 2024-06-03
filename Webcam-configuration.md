@@ -53,9 +53,9 @@ WebRTC does not have a standardized handshake to begin the connection, so OctoAp
 - You now see the go2rtc WebRTC webcam in OctoPrint as embedded webpage (iframe) and in OctoApp
 
 #### Janus
-- Install [Janus](https://janus.conf.meetecho.com/): Configure in Moonraker with webcam type "Janus"
-- Enter your Janus server URL as any webcam. When using Mainsail make sure to select "WebRTC (Janus)" as webcam type. For OctoPrint enter the URL as the normal Webcam and append `?octoAppJanus` to the end of the URL. For Fluidd, configure the URL as any webcam type and also append `?octoAppJanus` to the URL.
-- You now see the Janus WebRTC webcam in OctoApp, but there is no support for it in OctoPrint. Consider hosting a HTML webpage to display the Janus WebRTC webcam and configure it using the [Webcam iframe](https://plugins.octoprint.org/plugins/webcam_iframe/) plugin
+- Install [Janus](https://janus.conf.meetecho.com/)
+- When using Mainsail make sure to select "WebRTC (Janus)" as webcam type and enter the URL. For OctoPrint enter the URL as the normal Webcam and append `?octoAppJanus` to the end of the URL. For Fluidd, configure the URL as any webcam type and also append `?octoAppJanus` to the URL.
+- You now see the Janus WebRTC webcam in OctoApp, but there is no support for it in OctoPrint and Fluidd. Consider hosting a HTML webpage to display the Janus WebRTC webcam and configure it using the [Webcam iframe](https://plugins.octoprint.org/plugins/webcam_iframe/) plugin
 
 
 |  Platform | Supported | Comment | 
