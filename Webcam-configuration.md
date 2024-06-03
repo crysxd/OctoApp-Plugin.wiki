@@ -27,7 +27,7 @@ WebRTC offers a real time image with high quality and low latency. It uses less 
 ### Supported WebRTC servers
 WebRTC does not have a standardized handshake to begin the connection, so OctoApp needs to support the specific WebRTC server.
 
-- [camerastreamer](https://github.com/ayufan/camera-streamer): via [crowsnest](https://github.com/mainsail-crew/crowsnest)on Moonraker and Fluidd, configure with webcam type "WebRTC (camerastreamer)". Via [Camera-Streamer Control](https://plugins.octoprint.org/plugins/camerastreamer_control/) on OctoPrint, select WebRTC in the plugin settings.
+- [camerastreamer](https://github.com/ayufan/camera-streamer): via [crowsnest](https://github.com/mainsail-crew/crowsnest) on Moonraker and Fluidd, configure with webcam type "WebRTC (camerastreamer)". Via [Camera-Streamer Control](https://plugins.octoprint.org/plugins/camerastreamer_control/) on OctoPrint, select WebRTC in the plugin settings.
 - [go2rtc](https://github.com/AlexxIT/go2rtc): Configure in Moonraker and Fluidd with webcam type "go2rtc"
 - [Janus](https://janus.conf.meetecho.com/): Configure in Moonraker with webcam type "Janus"
 
