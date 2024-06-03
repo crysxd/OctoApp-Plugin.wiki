@@ -31,20 +31,31 @@ WebRTC does not have a standardized handshake to begin the connection, so OctoAp
 - [go2rtc](https://github.com/AlexxIT/go2rtc): Configure in Moonraker and Fluidd with webcam type "go2rtc"
 - [Janus](https://janus.conf.meetecho.com/): Configure in Moonraker with webcam type "Janus"
 
-### Setup with Klipper
 
+#### camerastreamer with Mainsail or Fluidd
 - Install the latest [crowsnest](https://github.com/mainsail-crew/crowsnest)
 - In your `crowsnest.conf` ensure the `mode` of your camera is set as `mode: camera-streamer`
 - Configure your camera in the Mainsail / Fluidd settings as "WebRTC (camerastreamer)"
 
-### Setup with OctoPi
+#### camerastreamer with OctoPi
 - Requires a OctoPi with "the new camera stack" image, not compatible with other OctoPi images
 - Install the latest [Camera-Streamer Control](https://plugins.octoprint.org/plugins/camerastreamer_control/)
 - After installation, activate WebRTC mode in the plugin settings
 
-### Setup with OctoPi
-> [!NOTE]  
-> WebRTC might not work via remote access. You can use the data saver option in OctoApp's webcam settings (settings icon above the webcam image) to get a basic image on the go.
+#### go2rtc with Mainsail or Fluidd
+- Install Install [go2rtc](https://github.com/AlexxIT/go2rtc) and configure your webcam
+- Configure your camera in the Mainsail / Fluidd settings as "WebRTC (go2rtc)"
+
+#### go2rtc with generic OctoPrint
+- Install [go2rtc](https://github.com/AlexxIT/go2rtc) and configure your webcam
+- Install the [Webcam iframe](https://plugins.octoprint.org/plugins/webcam_iframe/) plugin
+- Point the webcam iframe to the go2rtc WebRTC HTML page. Append `?octoAppGo2Rtc` to the end of the URL.
+- You now see the go2rtc WebRTC webcam in OctoPrint as embedded webpage (iframe) and in OctoApp
+
+#### Janus
+- Install [Janus](https://janus.conf.meetecho.com/): Configure in Moonraker with webcam type "Janus"
+- Enter your Janus server URL as any webcam. When using Mainsail make sure to select "WebRTC (Janus)" as webcam type. For OctoPrint enter the URL as the normal Webcam and append `?octoAppJanus` to the end of the URL. For Fluidd, configure the URL as any webcam type and also append `?octoAppJanus` to the URL.
+- You now see the Janus WebRTC webcam in OctoApp, but there is no support for it in OctoPrint. Consider hosting a HTML webpage to display the Janus WebRTC webcam and configure it using the [Webcam iframe](https://plugins.octoprint.org/plugins/webcam_iframe/) plugin
 
 
 |  Platform | Supported | Comment | 
@@ -52,6 +63,13 @@ WebRTC does not have a standardized handshake to begin the connection, so OctoAp
 | Android  | ✅ | Since version 2.1 |  
 | iOS  | ✅ | Since version 2.1 |  
 
+## iFrame webcam
+OctoApp supports showing a webpage in the app that contains the webcam image. This allows you to basically use any webcam solution that can be viewed in a browser. You can configure the webcam as any webcam type in OctoPrint, Mainsail or Fluidd. The URL should point to a HTML document that shows the webcam covering the entire webpage. Make sure to append `?octoAppIframe&octoAppVideoWidth=1280&octoAppVideoHeight=720` to the URL. Replace the values for width and height to allow OctoApp to poperly lay out the webcam in the app's UI. The absolute numbers don't matter, but the aspect ratio must be correct.
+
+|  Platform | Supported | Comment | 
+|---|---|---|
+| Android  | ✅ | Since version 2.1 |  
+| iOS  | ✅ | Since version 2.1 |  
 
 ## HLS
 HLS is a usually H.264 based live streaming protocol. Compared to MJPEG, HLS offers better picture quality and lower bandwidth consumption. It works by sending video segments to the app which are usually 5 to 10 seconds long. This means there will always be a significant delay in the video. You can configure HLS in OctoPrint/Mainsail/Fluidd by entering a Webcam URL that ends with `.m3u8` or `.m3u`, but there is no native support in the web interfaces. HLS is not supported via OctoEverywhere or ngrok, but you can enable the "Data saver" option in OctoApp which will tell the app to load snapshots from the snapshot URL instead of the video when you are connected via a mobile network and not Wifi.
