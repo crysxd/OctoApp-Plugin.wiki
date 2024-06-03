@@ -60,16 +60,16 @@ WebRTC does not have a standardized handshake to begin the connection, so OctoAp
 
 |  Platform | Supported | Comment | 
 |---|---|---|
-| Android  | ✅ | Since version 2.1 |  
-| iOS  | ✅ | Since version 2.1 |  
+| Android  | ✅ | Since app version 2.1 |  
+| iOS  | ✅ | Since app version 2.1 |  
 
 ## iFrame webcam
 OctoApp supports showing a webpage in the app that contains the webcam image. This allows you to basically use any webcam solution that can be viewed in a browser. You can configure the webcam as any webcam type in OctoPrint, Mainsail or Fluidd. The URL should point to a HTML document that shows the webcam covering the entire webpage. Make sure to append `?octoAppIframe&octoAppVideoWidth=1280&octoAppVideoHeight=720` to the URL. Replace the values for width and height to allow OctoApp to poperly lay out the webcam in the app's UI. The absolute numbers don't matter, but the aspect ratio must be correct.
 
 |  Platform | Supported | Comment | 
 |---|---|---|
-| Android  | ✅ | Since version 2.1 |  
-| iOS  | ✅ | Since version 2.1 |  
+| Android  | ✅ | Since app version 2.1 |  
+| iOS  | ✅ | Since app version 2.1 |  
 
 ## HLS
 HLS is a usually H.264 based live streaming protocol. Compared to MJPEG, HLS offers better picture quality and lower bandwidth consumption. It works by sending video segments to the app which are usually 5 to 10 seconds long. This means there will always be a significant delay in the video. You can configure HLS in OctoPrint/Mainsail/Fluidd by entering a Webcam URL that ends with `.m3u8` or `.m3u`, but there is no native support in the web interfaces. HLS is not supported via OctoEverywhere or ngrok, but you can enable the "Data saver" option in OctoApp which will tell the app to load snapshots from the snapshot URL instead of the video when you are connected via a mobile network and not Wifi.
@@ -79,8 +79,8 @@ HLS is a usually H.264 based live streaming protocol. Compared to MJPEG, HLS off
 
 |  Platform | Supported  |  Comment | 
 |---|---|---|
-| Android  | ✅ |potentially retired soon |  
-| iOS  | ❌ | not planned |  
+| Android  | ✅ | Potentially retired soon |  
+| iOS  | ❌ | Not planned |  
 
 ## RTSP
 RTSP is a usually H.264 based live streaming protocol and offers live video without a noticable delay. It is not supported via OctoEverywhere or ngrok, but you can enable the "Data saver" option in OctoApp which will tell the app to load snapshots from the snapshot URL instead of the video when you are connected via a mobile network and not Wifi. To make use of RTSP, enter a URL in the OctoPrint/Mainsail/Fluidd webcam settings that starts with `rtsp://` instead of `http://`.
@@ -90,5 +90,5 @@ RTSP is a usually H.264 based live streaming protocol and offers live video with
 
 |  Platform  | Supported  |  Comment |
 |---|---|---|
-| Android  | ✅ | potentially retired soon |  
-| iOS  | ❌ | not planned |  
+| Android  | ✅ | Potentially retired soon |  
+| iOS  | ❌ | Not planned |  
