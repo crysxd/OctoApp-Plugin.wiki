@@ -92,3 +92,20 @@ RTSP is a usually H.264 based live streaming protocol and offers live video with
 |---|---|---|
 | Android  | ✅ | Potentially retired soon |  
 | iOS  | ❌ | Not planned |  
+
+## How OctoApp handles webcam URLs and paths
+OctoApp reads the webcam URL or path from your Mainsail, Fluidd or OctoPrint settings. As these are webinterfaces running in a browser, OctoApp mirrors the behavior of browsers closely when it comes to resolving a webcam URL. 
+
+For the following examples, we assume OctoApp uses `http://printer.local:7777/printer` to communicate with your printer. The webcam URL can be configured in following ways.
+
+#### Example A: `http://mywebcam.local:8080/mjpeg`
+In this case, OctoApp identifies the webcam URL to be fully qualified and will use it as given, no modifications are made
+
+#### Example B: `http://localhost:8080/mjpeg`
+OctoApp assumes that `localhost` or `127.0.0.1` is not actually localhost (your phone) but the localhost of the printer. OctoApp will replace the host with the host of the URL used to communicate with your printer, in this example the resulting URL would be `http://printer.local:8080/mjpeg`
+
+#### Example C: `/webcam/?action=stream`
+This is an incomplete URL and OctoApp will use the parts from the URL that is used to communicate with your printer to complete it. In our example this results in `http://printer.local:8080/webcam/?action=stream`. Note that the `/printer/` part of the URL used to communicate with your printer was removed because the webcam URL starts with a `/`, so it's treated as an absolute path from the server root.
+
+#### Example D: `webcam/?action=stream`
+Similar to example C, the URL used to communicate with your printer is used to complete the URL. The webcam URL doesn't start with a `/`, so it's treated as a relative path to the path of the URL used to communicate with your printer. This results in `http://printer.local:8080/printer/webcam/?action=stream`
