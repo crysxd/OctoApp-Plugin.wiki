@@ -108,4 +108,4 @@ OctoApp assumes that `localhost` or `127.0.0.1` is not actually localhost (your 
 This is an incomplete URL and OctoApp will use the parts from the URL that is used to communicate with your printer to complete it. In our example this results in `http://printer.local:7777/webcam/?action=stream`. Note that the `/printer/` part of the URL used to communicate with your printer was removed because the webcam URL starts with a `/`, so it's treated as an absolute path from the server root.
 
 #### Example D: `webcam/?action=stream`
-Similar to example C, the URL used to communicate with your printer is used to complete the URL. The webcam URL doesn't start with a `/`, so it's treated as a relative path to the path of the URL used to communicate with your printer. This results in `http://printer.local:8080/printer/webcam/?action=stream`
+Similar to example C, the URL used to communicate with your printer is used to complete the URL. The webcam URL doesn't start with a `/`, so it's treated as a relative path to the path of the URL used to communicate with your printer. This results in `http://printer.local:7777/printer/webcam/?action=stream`
