@@ -52,6 +52,16 @@ WebRTC does not have a standardized handshake to begin the connection, so OctoAp
 - Point the webcam iframe to the go2rtc WebRTC HTML page. Append `?octoAppGo2Rtc` to the end of the URL.
 - You now see the go2rtc WebRTC webcam in OctoPrint as embedded webpage (iframe) and in OctoApp
 
+#### MediaMtx with Mainsail or Fluidd (since 2.2.26)
+- Install Install [MediaMtx](https://github.com/bluenviron/mediamtx) and configure your webcam
+- Configure your camera in the Mainsail / Fluidd settings as "WebRTC (MediaMtx)"
+
+#### MediaMtx with generic OctoPrint (since 2.2.26)
+- Install [MediaMtx](https://github.com/bluenviron/mediamtx) and configure your webcam
+- Install the [Webcam iframe](https://plugins.octoprint.org/plugins/webcam_iframe/) plugin
+- Point the webcam iframe to the go2rtc WebRTC HTML page. Append `?octoAppMediaMtx` to the end of the URL.
+- You now see the MediaMtx WebRTC webcam in OctoPrint as embedded webpage (iframe) and in OctoApp
+
 #### Janus
 - Install [Janus](https://janus.conf.meetecho.com/)
 - When using Mainsail make sure to select "WebRTC (Janus)" as webcam type and enter the URL. For OctoPrint enter the URL as the normal Webcam and append `?octoAppJanus` to the end of the URL. For Fluidd, configure the URL as any webcam type and also append `?octoAppJanus` to the URL.
