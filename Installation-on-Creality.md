@@ -1,9 +1,13 @@
 It is possible to use OctoApp with Creality printers running "Creality OS", this generally includes:
 
-- K1 family
+- K1/K2 family
 - Ender V3 and Ender V3 KE (not SE)
 - Creality CR10 SE
 - Any Creality printer with the Nebula Pad
+
+
+> [!TIP]  
+> If you experience stability issues with your prints on your K1 or K2 printer, you might run too many additional things on the machine. Consider running OctoApp and/or OctoEverywhere on an [external Raspberry Pi](https://github.com/crysxd/OctoApp-Plugin/wiki/Installation-on-an-external-device).
 
 # 1. Enable Root Access
 ### K1 machines
