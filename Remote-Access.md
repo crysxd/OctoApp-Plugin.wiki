@@ -51,4 +51,4 @@ tunnels:
 
 
 # Port forwarding
-TBD
+Port forwarding is strongly discouraged as it's not secure. You can combine it with a reverse proxy and Basic auth, but you should know how to set this up yourself if you attempt it :) Please do not go this route if you are not sure what you are doing and work professionally in this field.
