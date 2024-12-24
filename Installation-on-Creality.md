@@ -6,7 +6,7 @@ It is possible to use OctoApp with Creality printers running "Creality OS", this
 - Any Creality printer with the Nebula Pad
 
 # 1. Enable Root Access
-### K1 machines
+### K1/K2 machines
 - Make sure you have the latest firmware installed
 - On your screen select the "gear" icon on the bottom tab bar
 - Select "Root account information"
