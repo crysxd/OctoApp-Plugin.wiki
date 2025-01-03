@@ -34,7 +34,7 @@ Slicers allow you to place custom Gcode into your print files, e.g.
 
 - For any other slicer, you can always open the generated Gcode file and search for the layer (check the layer start comments of the slicer), manually insert the notification Gcode, and then save the file again 
 
-> [!INFO]  
+> [!NOTE]  
 The `OCTOAPP_NOTIFY` can't be called from a macro on Klipper, it must be part of the Gcode file printed
 
 > [!CAUTION]  
