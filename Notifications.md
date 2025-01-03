@@ -34,5 +34,8 @@ Slicers allow you to place custom Gcode into your print files, e.g.
 
 - For any other slicer, you can always open the generated Gcode file and search for the layer (check the layer start comments of the slicer), manually insert the notification Gcode, and then save the file again 
 
+> [!INFO]  
+The `OCTOAPP_NOTIFY` can't be called from a macro on Klipper, it must be part of the Gcode file printed
+
 > [!CAUTION]  
 > Due to a bug, the OctoPrint PrintTimeGenius plugin will count any command with a `G` in it as an arbitrary move command. This means that the above Gcode will slightly impact the print time estimation of the plugin, so don't place hundreds of these commands into your print (also note the limit of 10)
