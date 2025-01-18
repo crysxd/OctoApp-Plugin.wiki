@@ -5,6 +5,9 @@ It is possible to use OctoApp with Creality printers running "Creality OS", this
 - Creality CR10 SE
 - Any Creality printer with the Nebula Pad
 
+> [!TIP]  
+> If you experience stability issues with your prints on your K1 or K2 printer, you might run too many additional things on the machine. Consider running OctoApp and/or OctoEverywhere on an [external Raspberry Pi](https://github.com/crysxd/OctoApp-Plugin/wiki/Installation-on-an-external-device).
+
 # 1. Enable Root Access
 ### K1/K2 machines
 - Make sure you have the latest firmware installed
@@ -61,9 +64,6 @@ Now that the K1 Helper Script is up and running, perform following steps:
 
 # 5. Connect the app
 Well, not much to do! Next time you use OctoApp the app will register with the plugin automatically and will receive notifications moving forward. If the app doesn't connect to the plugin for 14 days, the plugin will automatically remove the app...until the app registers itself again automatically.
-
-> [!TIP]  
-> If you experience stability issues with your prints on your K1 or K2 printer, you might run too many additional things on the machine. Consider running OctoApp and/or OctoEverywhere on an [external Raspberry Pi](https://github.com/crysxd/OctoApp-Plugin/wiki/Installation-on-an-external-device).
 
 ----
 # Appendix: Manual installation
