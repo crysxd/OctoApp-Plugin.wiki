@@ -7,5 +7,5 @@ If you use Klipper you can also install the Companion plugin on an external devi
 2. Install OctoApp
 - Run git clone https://github.com/crysxd/OctoApp-Plugin octoapp
 - Run cd octoapp
-- Run ./install.sh
+- Run `./install.sh -companion`
 - The installation is now started, follow the prompts on screen
