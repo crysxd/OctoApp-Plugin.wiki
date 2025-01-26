@@ -89,7 +89,7 @@ HLS is a usually H.264 based live streaming protocol. Compared to MJPEG, HLS off
 
 |  Platform | Supported  |  Comment | 
 |---|---|---|
-| Android  | ✅ | Potentially retired soon |  
+| Android  | ✅ |  |  
 | iOS  | ✅ | Since app version 2.2.34 |  
 
 ## RTSP
@@ -100,7 +100,7 @@ RTSP is a usually H.264 based live streaming protocol and offers live video with
 
 |  Platform  | Supported  |  Comment |
 |---|---|---|
-| Android  | ✅ | Potentially retired soon |  
+| Android  | ✅ |  |  
 | iOS  | ❌ | Not planned |  
 
 ## How OctoApp handles webcam URLs and paths
