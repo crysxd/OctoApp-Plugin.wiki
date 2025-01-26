@@ -90,7 +90,7 @@ HLS is a usually H.264 based live streaming protocol. Compared to MJPEG, HLS off
 |  Platform | Supported  |  Comment | 
 |---|---|---|
 | Android  | ✅ | Potentially retired soon |  
-| iOS  | ❌ | Not planned |  
+| iOS  | ✅ | Since app version 2.2.34 |  
 
 ## RTSP
 RTSP is a usually H.264 based live streaming protocol and offers live video without a noticable delay. It is not supported via OctoEverywhere or ngrok, but you can enable the "Data saver" option in OctoApp which will tell the app to load snapshots from the snapshot URL instead of the video when you are connected via a mobile network and not Wifi. To make use of RTSP, enter a URL in the OctoPrint/Mainsail/Fluidd webcam settings that starts with `rtsp://` instead of `http://`.
