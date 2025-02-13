@@ -48,9 +48,8 @@ WebRTC does not have a standardized handshake to begin the connection, so OctoAp
 
 #### go2rtc with generic OctoPrint
 - Install [go2rtc](https://github.com/AlexxIT/go2rtc) and configure your webcam
-- Install the [Webcam iframe](https://plugins.octoprint.org/plugins/webcam_iframe/) plugin
-- Point the webcam iframe to the go2rtc WebRTC HTML page. Append `?octoAppGo2Rtc` to the end of the URL.
-- You now see the go2rtc WebRTC webcam in OctoPrint as embedded webpage (iframe) and in OctoApp
+- Install the [go2rtc plugin](https://plugins.octoprint.org/plugins/go2rtc/) plugin
+- Configure the go2rtc plugin in the OctoPrint settings
 
 #### MediaMtx with Mainsail or Fluidd (since 2.2.26)
 - Install Install [MediaMtx](https://github.com/bluenviron/mediamtx) and configure your webcam
