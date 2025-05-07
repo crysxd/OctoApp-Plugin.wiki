@@ -35,7 +35,28 @@ Slicers allow you to place custom Gcode into your print files, e.g.
 - For any other slicer, you can always open the generated Gcode file and search for the layer (check the layer start comments of the slicer), manually insert the notification Gcode, and then save the file again 
 
 > [!NOTE]  
-The `OCTOAPP_NOTIFY` can't be called from a macro on Klipper, it must be part of the Gcode file printed
+The `OCTOAPP_NOTIFY` can't be called from a macro on Klipper, it must be part of the Gcode file printed (see below)
 
 > [!CAUTION]  
 > Due to a bug, the OctoPrint PrintTimeGenius plugin will count any command with a `G` in it as an arbitrary move command. This means that the above Gcode will slightly impact the print time estimation of the plugin, so don't place hundreds of these commands into your print (also note the limit of 10)
+
+## Custom notifications in Klipper macros
+The `OCTOAPP_NOTIFY` command does not work in Klipper macros out of the box. The reason is that the plugin detects the command in printed files. You can use the alternate command `OCTOAPP_NOTIFY_STATUS` after adding the below macros to your setup. This command will work when placed in files and when called from macros.
+
+> [!NOTE]  
+This requires the OctoApp Plugin 2.1.13 or newer
+
+```
+[gcode_macro _OCTOAPP_STATUS]
+variable_notify_message: ""
+gcode:
+
+[gcode_macro OCTOAPP_NOTIFY_STATUS]
+description: Send a notification with a custom message and CPU time
+gcode:
+    {% set message = params.MESSAGE|default("") %}
+    {% set cpu_time = printer["system_stats"].cputime %}
+    {% set final_message =  message ~ "~~~" ~ cpu_time %}
+    
+    SET_GCODE_VARIABLE MACRO=_OCTOAPP_STATUS VARIABLE=notify_message VALUE="'{ final_message }'"
+```
