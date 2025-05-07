@@ -103,6 +103,7 @@ RTSP is a usually H.264 based live streaming protocol and offers live video with
 | iOS  | ❌ | Not planned |  
 
 ## Overriding Webcam port
+In some rare cases you want to override the port of the webcam. This is most commonly the case when you use one host for multiple Klippers and want to connect them all to OctoApp. In this case you can append `?octoAppPortOverride=8080` to the URL. This will let OctoApp know to use port `8080`. Please note that if you already have a `?` in the URL you need to append `&octoAppPortOverride=8080`, so the result will look like `webcam/?action=stream&octoAppPortOverride=8080`.
 
 
 ## How OctoApp handles webcam URLs and paths
