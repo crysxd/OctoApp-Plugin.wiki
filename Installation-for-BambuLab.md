@@ -6,7 +6,7 @@ The Companion Plugin is 100% optional and only required for notifications and Li
 > Support for BambuLab was added with OctoApp 3.0 which is currently in closed beta
 
 1. Prepare the Raspberry
-- Open an SSH connection
+- Open an SSH connection (learn more [here](https://docs.vorondesign.com/build/software/ssh.html))
 - Run `sudo apt-get update`
 
 2. Install OctoApp
