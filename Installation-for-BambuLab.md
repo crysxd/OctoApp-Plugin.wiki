@@ -13,7 +13,6 @@ The Companion Plugin is 100% optional and only required for notifications and Li
 - Run `cd ~`
 - Run `git clone https://github.com/crysxd/OctoApp-Plugin octoapp`
 - Run `cd octoapp`
-- Run `git fetch && git checkout bambu`
 - Run `./install.sh -bambu`
 - The installation is now started, follow the prompts on screen
 
