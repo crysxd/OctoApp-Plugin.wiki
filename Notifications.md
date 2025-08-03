@@ -16,6 +16,14 @@ OctoApp will notify you about events in your print:
 Notifications can be customized on the device by changing their sound and behvior in the operating system settings for OctoApp, both iOS and Android.
 
 ## Custom notifications
+
+|  Printer type | Supported  |  
+|---|---|
+| OctoPrint  | ✅ |  
+| Klipper/Moonraker  | ✅ |  
+| BambuLab | ❌ |  
+| Elegoo Centauri | ❌ |  
+
 OctoApp also allows you to send arbitrary notifications during a print, e.g. when you want to observe a specific moment of the print. Custom notifications are limited to 10 per print. If the limit is exceeded you get a notification telling you so and subsequent notifications are no longer send until the print is ended.
 
 To send a custom notification you can use the following command for both OctoPrint and Klipper:
