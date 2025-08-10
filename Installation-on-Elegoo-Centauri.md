@@ -3,7 +3,7 @@ If you use OctoApp with a Elegoo Centauri printer, you need to install the Compa
 The Companion Plugin is 100% optional and only required for notifications and Live Activities.
 
 > [!NOTE]  
-> Support for Elegoo Centauri was added with OctoApp 3.0 which is currently in closed beta
+> Support for Elegoo Centauri was added with OctoApp 3.0
 
 1. Prepare the Raspberry
 - Open an SSH connection (learn more [here](https://docs.vorondesign.com/build/software/ssh.html))
