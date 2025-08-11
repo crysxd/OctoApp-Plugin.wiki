@@ -22,3 +22,8 @@ The app will automatically detect the plugin and register itself for notificatio
 - Open an SSH connection (learn more [here](https://docs.vorondesign.com/build/software/ssh.html))
 - Run `cd ~/octoapp`
 - Run `./update.sh`
+
+## Uninstalling the plugin
+- Open an SSH connection (learn more [here](https://docs.vorondesign.com/build/software/ssh.html))
+- Run `cd ~/octoapp`
+- Run `./uninstall.sh`
