@@ -17,3 +17,8 @@ The Companion Plugin is 100% optional and only required for notifications and Li
 - The installation is now started, follow the prompts on screen
 
 The app will automatically detect the plugin and register itself for notifications
+
+# Updating the plugin
+- Open an SSH connection (learn more [here](https://docs.vorondesign.com/build/software/ssh.html))
+- Run `cd ~/octoapp`
+- Run `./update.sh`
