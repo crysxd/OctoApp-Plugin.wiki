@@ -68,3 +68,6 @@ gcode:
     
     SET_GCODE_VARIABLE MACRO=_OCTOAPP_STATUS VARIABLE=notify_message VALUE="'{ final_message }'"
 ```
+
+After the above macros are added you can use this command to send notifications to the app!
+```OCTOAPP_NOTIFY_STATUS MESSAGE=Hello World!```
