@@ -27,3 +27,51 @@ The app will automatically detect the plugin and register itself for notificatio
 - Open an SSH connection (learn more [here](https://docs.vorondesign.com/build/software/ssh.html))
 - Run `cd ~/octoapp`
 - Run `./uninstall.sh`
+
+
+## Tips and tricks
+
+### Finding your Access Code
+#### X1 series
+
+- Use the touch screen on your X1 Carbon or X1E to open the printer settings.
+  - The settings icon is an octagon with a black dot in the middle.
+- Select the "General" tab at the top of the settings page.
+- Look for the text that says "Access Code"
+
+#### P1 Series
+
+- Use the screen on your P1P or P1s to open the printer settings.
+  - The settings icon is an octagon with a black dot in the middle.
+- Select the WLAN option in the settings menu.
+- At the bottom, you will find the Access Code.
+
+#### A1 Series
+
+- Use the screen on your A1 or A1 Mini to open the printer settings.
+- Press the down arrow on the settings list until you see "LAN Only Mode" and tap it.
+- Write down or take a picture of the Access Code.
+
+
+### Finding your Serial Number
+Please refer to the [official Bambu Lab documentation](https://wiki.bambulab.com/en/general/find-sn)
+
+### Finding your Bambu Lab printer's IP address
+#### X1 series
+
+- Use the touch screen on your X1 Carbon or X1E to open the printer settings.
+  - The settings icon is an octagon with a black dot in the middle.
+- Select the "Network" tab at the top of the settings page.
+- Look for the text that says "IP"
+
+#### P1 Series
+
+- Use the screen on your P1P or P1s to open the printer settings.
+  - The settings icon is an octagon with a black dot in the middle.
+- Select the WLAN option in the settings menu.
+- Look for the text that says "IP"
+
+#### A1 Series
+- Use the screen on your A1 or A1 Mini to open the printer settings.
+- Press the down arrow on the settings list until you see "LAN Only Mode" and tap it.
+- Look for the text that says "IP"
