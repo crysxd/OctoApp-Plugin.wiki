@@ -1,4 +1,4 @@
-> [!WARN]  
+> [!WARNING]  
 You can't use the Docker version of the OctoApp plugin with OctoPrint. Please install it via the OctoPrint plugin manager
 
 > [!NOTE]  
