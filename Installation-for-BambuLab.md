@@ -96,10 +96,10 @@ bambu_rtsp_streamer:
       #- "33005-33099:33005-33099/udp"
 
     environment:
-      - RTSP_URL=rtsps://bblp:{{accessCode}}@192.168.3.20:322/streaming/live/1
+      - RTSP_URL=rtsps://bblp:{{accessCode}}@{{printerIp}}/streaming/live/1
 ```
 
-Make sure to replace `{{accessCode}}` with your printer's LAN Access Code.
+Make sure to replace `{{accessCode}}` with your printer's LAN Access Code and `{{printerIp}}`
 
 In OctoApp, go to main menu > Settings > Edit (your Bambu printer) > Manage Webcams > Add webcam. Configure the new webcam as:
 - Type: `RTSP`
