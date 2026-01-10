@@ -53,6 +53,27 @@ OctoPrint is now connected to OctoApp. Have fun! :)
 
 ## Klipper / Mainsail / Fluidd / Moonraker
 
+OctoApp connects to the Moonraker web server, which is the underlying server component of Fluidd and Mainsail. 
+
+### 1. Starting connection
+Select the "Connect Klipper" option in OctoApp's login screen
+
+| Login screen in OctoApp  |
+| --- |
+| <img height="400" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
+
+
+### 2. Entering IP address or hostname
+After selecting `Connect OctoPrint`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open Mainsail or Fluidd in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your Mainsail or Fluidd running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
+
+| Browser window with IP address as URL | Browser window with hostname as URL |  Input in OctoApp  |
+|-------|-----|-------|
+| <img height="400" alt="Screenshot 2026-01-10 at 13 34 13" src="https://github.com/user-attachments/assets/ed278977-01b8-43d0-93ec-dbc8ab5d62f0" /> | <img height="400"  alt="Screenshot 2026-01-10 at 13 39 20" src="https://github.com/user-attachments/assets/bc58edef-f4da-433e-b5ca-1086dc39190e" />  | <img height="400" alt="Screenshot_20260110_134722" src="https://github.com/user-attachments/assets/43db93ed-351a-41d9-9dee-44279f78cc58" /> |
+
+> [!WARNING]  
+> Android has sometimes issues connecting to .local domains. If you usually access your printer via octopi.local or similar, it's adviced to use the printer's IP address. Please see [here](#3-octopilocal-and-other-local-addresses) for more info
+
+
 ## Elegoo Centauri
 
 > [!WARNING]  
@@ -78,7 +99,6 @@ A host name is a reference to a device on the network. Hostnames can be resolved
 Each network device has 65000 "ports" that can be used to connect to a specific application on this network device. Some printer webinterfaces might not run on the standard HTTP port 80 (443 for HTTPS) in which case you need to specify the port number.
 
 ## What is a URL?
-### Manually resolve a hostname
 A URL is a "link" to a resource on the network. It consists of 4 parts:
 
 - Protocol (always `http://` or `https://`). OctoApp will assume `http://` if not specified.
@@ -109,6 +129,7 @@ Make sure you are on the correct WiFi network. This is the most common issue. If
 If you a .local address and you are on Android in particular, try to use the IP address as described below.
 
 ### Finding OctoPrint's IP address
+
 Finding your OctoPrint's [IP address](#what-is-an-ip-address) is generally easy. I will assume you can access your OctoPrint webinteface in your browser. The section in red is the IP address. If the section in red (before the first `/` or `:`) is not an [IP address](#what-is-an-ip-address) but a hostname like `octopi.local`, please follow the steps below to resovle the IP address from the [hostname](#what-is-a-host-name)
 please follow [these steps](#manually-resolve-a-hostname)
 <img width="1110" height="820" alt="Screenshot 2026-01-10 at 13 09 46" src="https://github.com/user-attachments/assets/2c182fcc-85ae-43de-a204-9fa25ddbe02b" />
@@ -120,7 +141,8 @@ Many people automatically type "HTTPS" but in your home network you use "HTTP" w
 ## 5. Make sure you can open the webinterface on the phone's browser
 For OctoPrint, Klipper (Mainsail, Fluidd, Moonraker) and Elegoo Centauri: Open the webinterface in your phone's browser. If this does not work, the issue is not in the app but your phone can't communicate with your printer
 
-
+## 6. Special case: Reverse Proxy setup
+If you use a reverse proxy please make sure web socket connections are properly upgraded. By default, this is not the case and prevents OctoApp from connecting. The OctoPrint documentation has (sample configurations)[https://community.octoprint.org/t/reverse-proxy-configuration/1107#configuration-examples-2] for common reverse proxy setups. You can also ask ChatGPT to check your config and to enabled websocket upgrades.
 
 ## Still no luck?
 
