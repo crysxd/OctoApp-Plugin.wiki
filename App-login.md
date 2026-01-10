@@ -14,6 +14,8 @@ OctoApp supports auto-discovery of OctoPrint. If you are running e.g. an OctoPi 
 ### 2. Entering IP address or hostname
 After selecting `Connect OctoPrint`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open OctoPrint in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your OctoPrint running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
 
+If you need to configure special HTTP headers, you can use the `<>` icon to do so. You do not have to add Basic Auth credentials if as you will be prompted for those in the next step.
+
 | Browser window with IP address as URL | Browser window with hostname as URL |  Input in OctoApp  |
 |-------|-----|-------|
 | <img height="400" alt="Screenshot 2026-01-10 at 13 34 13" src="https://github.com/user-attachments/assets/ed278977-01b8-43d0-93ec-dbc8ab5d62f0" /> | <img height="400"  alt="Screenshot 2026-01-10 at 13 39 20" src="https://github.com/user-attachments/assets/bc58edef-f4da-433e-b5ca-1086dc39190e" />  | <img height="400" alt="Screenshot_20260110_134722" src="https://github.com/user-attachments/assets/43db93ed-351a-41d9-9dee-44279f78cc58" /> |
@@ -24,7 +26,7 @@ After selecting `Connect OctoPrint`, you are prompted to enter your printer's [U
 
 
 ### 3. Connection checks
-OctoApp will now attempt to connect to your printer. If the provided information is correct, this will just continue on it's own. If something goes wrong, please double check your input from step 2. and follow the troubleshooting steps on screen and then check the [troubleshooting instructions](#troubleshooting).
+OctoApp will now attempt to connect to your OctoPrint. If the provided information is correct, this will just continue on it's own. If something goes wrong, please double check your input from step 2. and follow the troubleshooting steps on screen and then check the [troubleshooting instructions](#troubleshooting).
 
 | Connection checks  | Failed connection attempt |
 | --- | --- |
@@ -66,18 +68,74 @@ Select the "Connect Klipper" option in OctoApp's login screen
 ### 2. Entering IP address or hostname
 After selecting `Connect OctoPrint`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open Mainsail or Fluidd in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your Mainsail or Fluidd running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
 
+If you have both Mainsail and Fluidd installed, OctoApp will use the settings of the web interface you give the URL to in this step. This can influence which webcams you see in the app and other settings like the interface color.
+
+If you need to configure special HTTP headers, you can use the `<>` icon to do so. You do not have to add Basic Auth credentials if as you will be prompted for those in the next step.
+
 | Browser window with IP address as URL | Browser window with hostname as URL |  Input in OctoApp  |
 |-------|-----|-------|
-| <img height="400" alt="Screenshot 2026-01-10 at 13 34 13" src="https://github.com/user-attachments/assets/ed278977-01b8-43d0-93ec-dbc8ab5d62f0" /> | <img height="400"  alt="Screenshot 2026-01-10 at 13 39 20" src="https://github.com/user-attachments/assets/bc58edef-f4da-433e-b5ca-1086dc39190e" />  | <img height="400" alt="Screenshot_20260110_134722" src="https://github.com/user-attachments/assets/43db93ed-351a-41d9-9dee-44279f78cc58" /> |
+| <img height="400" alt="Screenshot 2026-01-10 at 14 36 02" src="https://github.com/user-attachments/assets/ee99e0e5-5b5b-4729-913f-58ddf63300b9" /> | <img height="400" alt="Screenshot 2026-01-10 at 14 32 19" src="https://github.com/user-attachments/assets/1ee494cc-a9a2-480a-9bb6-97ffed773da2" /> | <img height="400" alt="Screenshot_20260110_143727" src="https://github.com/user-attachments/assets/0ace6d44-ad0f-4094-8c0e-89fe57ad7354" /> |
+
 
 > [!WARNING]  
-> Android has sometimes issues connecting to .local domains. If you usually access your printer via octopi.local or similar, it's adviced to use the printer's IP address. Please see [here](#3-octopilocal-and-other-local-addresses) for more info
+> Android has sometimes issues connecting to .local domains. If you usually access your printer via mainsail.local or similar, it's adviced to use the printer's IP address. Please see [here](#3-octopilocal-and-other-local-addresses) for more info
+
+### 3. Connection checks
+OctoApp will now attempt to connect to your Mainsail or Fluidd. If the provided information is correct, this will just continue on it's own. If something goes wrong, please double check your input from step 2. and follow the troubleshooting steps on screen and then check the [troubleshooting instructions](#troubleshooting). If you configured access controls (e.g. username and password) you will be prompted to provide an API key. You can create one in your Fluidd settings.
+
+| Connection checks  | Failed connection attempt |
+| --- | --- |
+|<img  height="400" alt="Screenshot_20260110_134828" src="https://github.com/user-attachments/assets/aa528117-9dcc-4e88-a172-9a09d1f552ca" />|  <img  height="400" alt="Screenshot_20260110_135056" src="https://github.com/user-attachments/assets/aaad1f83-eef2-453e-9a52-f6c56bc3454a" /> |
+
+
+### 4. Success
+Mainsail or Fluidd is now connected to OctoApp. Have fun! :)
+
+| Connection ready  |
+| --- |
+| <img height="400" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
 
 
 ## Elegoo Centauri
 
 > [!WARNING]  
 > These steps are only for the Elegoo **Centauri**, not for other Elegoo models. Other Elegoo machines that are network enabled use Klipper, please follow these steps. You can connect any Elegoo machine to OctoApp via OctoPrint and a USB cable connection to the device running OctoPrint (Raspberry Pi, old laptop, ...)
+
+### 1. Starting connection
+Select the "Connect Elegoo Centauri" option in OctoApp's login screen
+
+| Login screen in OctoApp  |
+| --- |
+| <img height="400" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
+
+
+### 2. Entering IP address or hostname
+After selecting `Connect OctoPrint`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open Mainsail or Fluidd in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your Mainsail or Fluidd running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
+
+If you have both Mainsail and Fluidd installed, OctoApp will use the settings of the web interface you give the URL to in this step. This can influence which webcams you see in the app and other settings like the interface color.
+
+If you need to configure special HTTP headers, you can use the `<>` icon to do so. You do not have to add Basic Auth credentials if as you will be prompted for those in the next step.
+
+| IP address in printer network settings |  Input in OctoApp  |
+|-------|-----|
+| <img height="400" alt="Screenshot_20260110_144616" src="https://github.com/user-attachments/assets/3379f9bc-2571-4c66-9631-3c5c1cb1a044" /> | <img height="400" alt="Screenshot_20260110_144828" src="https://github.com/user-attachments/assets/b79449e2-3201-45c4-94a9-710348d525f7" />|
+
+### 3. Connection checks
+OctoApp will now attempt to connect to your Elegoo Centauri. If the provided information is correct, this will just continue on it's own. If something goes wrong, please double check your input from step 2. and follow the troubleshooting steps on screen and then check the [troubleshooting instructions](#troubleshooting).
+
+| Connection checks  | Failed connection attempt |
+| --- | --- |
+|<img height="400" alt="Screenshot_20260110_144616" src="https://github.com/user-attachments/assets/9ea40f64-3ac6-43bb-a9a2-41bb38663c08" />|  <img height="400" alt="Screenshot_20260110_145928" src="https://github.com/user-attachments/assets/abd08082-e580-4aad-a08a-135c70915548" /> |
+
+
+### 4. Success
+You Elegoo Centauri is now connected to OctoApp. Have fun! :)
+
+| Connection ready  |
+| --- |
+| <img height="400" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
+
+
 
 ## Bambu Lab 
 
@@ -94,6 +152,20 @@ An IP address is a network address that is needed to connect to another device o
 
 ## What is a host name?
 A host name is a reference to a device on the network. Hostnames can be resolved to an IP address via your router or by asking every device in the network if they are referred by a certain hostname (mDNS "zero conf networking").
+
+###Manually resolve a hostname
+
+You can manually resolve a hostname to an IP address on your Windows PC, Mac or Linux machine. Simply open a console / terminal window:
+
+ - On windows, press windows key + R. Type cmd in the input box and press enter
+ - On macOS, press cmd + space bar. Type "Terminal" and select the Terminal app
+ - On Linux, you know what to do :)
+
+In the terminal / console window type ping {hostname} (replace {hostname} with the hostname you want to resovle, e.g. octopi.local) and press enter. The hostname must not include `http://` or anything after `:` or `/`. You will see multiple lines like this where the 4 number blocks with dots after the from are the [IP address](#what-is-an-ip-address) you are looking for:
+
+```
+64 bytes from 100.99.72.31: icmp_seq=0 ttl=64 time=1.781 ms
+```
 
 ## What is a port number?
 Each network device has 65000 "ports" that can be used to connect to a specific application on this network device. Some printer webinterfaces might not run on the standard HTTP port 80 (443 for HTTPS) in which case you need to specify the port number.
