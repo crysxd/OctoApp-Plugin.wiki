@@ -8,7 +8,7 @@ OctoApp supports auto-discovery of OctoPrint. If you are running e.g. an OctoPi 
 
 | Login screen in OctoApp  |
 | --- |
-| <img height="400" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
+| <img height="350" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
 
 
 ### 2. Entering IP address or hostname
@@ -18,7 +18,7 @@ If you need to configure special HTTP headers, you can use the `<>` icon to do s
 
 | Browser window with IP address as URL | Browser window with hostname as URL |  Input in OctoApp  |
 |-------|-----|-------|
-| <img height="400" alt="Screenshot 2026-01-10 at 13 34 13" src="https://github.com/user-attachments/assets/ed278977-01b8-43d0-93ec-dbc8ab5d62f0" /> | <img height="400"  alt="Screenshot 2026-01-10 at 13 39 20" src="https://github.com/user-attachments/assets/bc58edef-f4da-433e-b5ca-1086dc39190e" />  | <img height="400" alt="Screenshot_20260110_134722" src="https://github.com/user-attachments/assets/43db93ed-351a-41d9-9dee-44279f78cc58" /> |
+| <img height="350" alt="Screenshot 2026-01-10 at 13 34 13" src="https://github.com/user-attachments/assets/ed278977-01b8-43d0-93ec-dbc8ab5d62f0" /> | <img height="350"  alt="Screenshot 2026-01-10 at 13 39 20" src="https://github.com/user-attachments/assets/bc58edef-f4da-433e-b5ca-1086dc39190e" />  | <img height="350" alt="Screenshot_20260110_134722" src="https://github.com/user-attachments/assets/43db93ed-351a-41d9-9dee-44279f78cc58" /> |
 
 > [!WARNING]  
 > Android has sometimes issues connecting to .local domains. If you usually access your printer via octopi.local or similar, it's adviced to use the printer's IP address. Please see [here](#3-octopilocal-and-other-local-addresses) for more info
@@ -30,7 +30,7 @@ OctoApp will now attempt to connect to your OctoPrint. If the provided informati
 
 | Connection checks  | Failed connection attempt |
 | --- | --- |
-|<img  height="400" alt="Screenshot_20260110_134828" src="https://github.com/user-attachments/assets/aa528117-9dcc-4e88-a172-9a09d1f552ca" />|  <img  height="400" alt="Screenshot_20260110_135056" src="https://github.com/user-attachments/assets/aaad1f83-eef2-453e-9a52-f6c56bc3454a" /> |
+|<img  height="350" alt="Screenshot_20260110_134828" src="https://github.com/user-attachments/assets/aa528117-9dcc-4e88-a172-9a09d1f552ca" />|  <img  height="350" alt="Screenshot_20260110_135056" src="https://github.com/user-attachments/assets/aaad1f83-eef2-453e-9a52-f6c56bc3454a" /> |
 
 
 ### 4. Grant access
@@ -38,7 +38,7 @@ OctoPrint requires confirmation to allow access from OctoApp. When you see the b
 
 | OctoApp waiting for access  | Access request in OctoPrint webinterface |
 | --- | --- |
-| <img  height="400" alt="Screenshot_20260110_134832" src="https://github.com/user-attachments/assets/ee67add4-8922-433a-a5cc-cff644b05672" /> |  <img height="400" alt="Screenshot 2026-01-10 at 13 53 23" src="https://github.com/user-attachments/assets/7cc39da4-082a-4ea1-af16-c11b7c99bcbb" /> |
+| <img  height="350" alt="Screenshot_20260110_134832" src="https://github.com/user-attachments/assets/ee67add4-8922-433a-a5cc-cff644b05672" /> |  <img height="350" alt="Screenshot 2026-01-10 at 13 53 23" src="https://github.com/user-attachments/assets/7cc39da4-082a-4ea1-af16-c11b7c99bcbb" /> |
 
 > [!TIP]  
 > If you don't see the access request, make sure to have the OctoPrint webinterface open before starting the login flow in OctoApp or try to reload the webinterface when the access request should appear.
@@ -49,7 +49,7 @@ OctoPrint is now connected to OctoApp. Have fun! :)
 
 | Connection ready  |
 | --- |
-| <img height="400" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
+| <img height="350" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
 
 
 
@@ -62,11 +62,11 @@ Select the "Connect Klipper" option in OctoApp's login screen
 
 | Login screen in OctoApp  |
 | --- |
-| <img height="400" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
+| <img height="350" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
 
 
 ### 2. Entering IP address or hostname
-After selecting `Connect OctoPrint`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open Mainsail or Fluidd in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your Mainsail or Fluidd running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
+After selecting `Connect Klipper`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open Mainsail or Fluidd in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your Mainsail or Fluidd running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
 
 If you have both Mainsail and Fluidd installed, OctoApp will use the settings of the web interface you give the URL to in this step. This can influence which webcams you see in the app and other settings like the interface color.
 
@@ -74,7 +74,7 @@ If you need to configure special HTTP headers, you can use the `<>` icon to do s
 
 | Browser window with IP address as URL | Browser window with hostname as URL |  Input in OctoApp  |
 |-------|-----|-------|
-| <img height="400" alt="Screenshot 2026-01-10 at 14 36 02" src="https://github.com/user-attachments/assets/ee99e0e5-5b5b-4729-913f-58ddf63300b9" /> | <img height="400" alt="Screenshot 2026-01-10 at 14 32 19" src="https://github.com/user-attachments/assets/1ee494cc-a9a2-480a-9bb6-97ffed773da2" /> | <img height="400" alt="Screenshot_20260110_143727" src="https://github.com/user-attachments/assets/0ace6d44-ad0f-4094-8c0e-89fe57ad7354" /> |
+| <img height="350" alt="Screenshot 2026-01-10 at 14 36 02" src="https://github.com/user-attachments/assets/ee99e0e5-5b5b-4729-913f-58ddf63300b9" /> | <img height="350" alt="Screenshot 2026-01-10 at 14 32 19" src="https://github.com/user-attachments/assets/1ee494cc-a9a2-480a-9bb6-97ffed773da2" /> | <img height="350" alt="Screenshot_20260110_143727" src="https://github.com/user-attachments/assets/0ace6d44-ad0f-4094-8c0e-89fe57ad7354" /> |
 
 
 > [!WARNING]  
@@ -85,7 +85,7 @@ OctoApp will now attempt to connect to your Mainsail or Fluidd. If the provided 
 
 | Connection checks  | Failed connection attempt |
 | --- | --- |
-|<img  height="400" alt="Screenshot_20260110_134828" src="https://github.com/user-attachments/assets/aa528117-9dcc-4e88-a172-9a09d1f552ca" />|  <img  height="400" alt="Screenshot_20260110_135056" src="https://github.com/user-attachments/assets/aaad1f83-eef2-453e-9a52-f6c56bc3454a" /> |
+|<img  height="350" alt="Screenshot_20260110_134828" src="https://github.com/user-attachments/assets/aa528117-9dcc-4e88-a172-9a09d1f552ca" />|  <img  height="350" alt="Screenshot_20260110_135056" src="https://github.com/user-attachments/assets/aaad1f83-eef2-453e-9a52-f6c56bc3454a" /> |
 
 
 ### 4. Success
@@ -93,7 +93,7 @@ Mainsail or Fluidd is now connected to OctoApp. Have fun! :)
 
 | Connection ready  |
 | --- |
-| <img height="400" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
+| <img height="350" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
 
 
 ## Elegoo Centauri
@@ -106,11 +106,11 @@ Select the "Connect Elegoo Centauri" option in OctoApp's login screen
 
 | Login screen in OctoApp  |
 | --- |
-| <img height="400" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
+| <img height="350" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
 
 
 ### 2. Entering IP address or hostname
-After selecting `Connect OctoPrint`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open Mainsail or Fluidd in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your Mainsail or Fluidd running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
+After selecting `Connect Elegoo Centauri`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open Mainsail or Fluidd in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your Mainsail or Fluidd running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
 
 If you have both Mainsail and Fluidd installed, OctoApp will use the settings of the web interface you give the URL to in this step. This can influence which webcams you see in the app and other settings like the interface color.
 
@@ -118,14 +118,14 @@ If you need to configure special HTTP headers, you can use the `<>` icon to do s
 
 | IP address in printer network settings |  Input in OctoApp  |
 |-------|-----|
-| <img height="400" alt="Screenshot_20260110_144616" src="https://github.com/user-attachments/assets/3379f9bc-2571-4c66-9631-3c5c1cb1a044" /> | <img height="400" alt="Screenshot_20260110_144828" src="https://github.com/user-attachments/assets/b79449e2-3201-45c4-94a9-710348d525f7" />|
+| <img height="350" alt="Screenshot_20260110_144616" src="https://github.com/user-attachments/assets/3379f9bc-2571-4c66-9631-3c5c1cb1a044" /> | <img height="350" alt="Screenshot_20260110_144828" src="https://github.com/user-attachments/assets/b79449e2-3201-45c4-94a9-710348d525f7" />|
 
 ### 3. Connection checks
 OctoApp will now attempt to connect to your Elegoo Centauri. If the provided information is correct, this will just continue on it's own. If something goes wrong, please double check your input from step 2. and follow the troubleshooting steps on screen and then check the [troubleshooting instructions](#troubleshooting).
 
 | Connection checks  | Failed connection attempt |
 | --- | --- |
-|<img height="400" alt="Screenshot_20260110_144616" src="https://github.com/user-attachments/assets/9ea40f64-3ac6-43bb-a9a2-41bb38663c08" />|  <img height="400" alt="Screenshot_20260110_145928" src="https://github.com/user-attachments/assets/abd08082-e580-4aad-a08a-135c70915548" /> |
+|<img height="350" alt="Screenshot_20260110_144616" src="https://github.com/user-attachments/assets/9ea40f64-3ac6-43bb-a9a2-41bb38663c08" />|  <img height="350" alt="Screenshot_20260110_145928" src="https://github.com/user-attachments/assets/abd08082-e580-4aad-a08a-135c70915548" /> |
 
 
 ### 4. Success
@@ -133,11 +133,63 @@ You Elegoo Centauri is now connected to OctoApp. Have fun! :)
 
 | Connection ready  |
 | --- |
-| <img height="400" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
+| <img height="350" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
 
 
 
 ## Bambu Lab 
+
+### 1. Starting connection
+OctoApp will attempt to automatically discover your Bambu Lab printer. If your printer is shown after a few seconds, you can select it and skip to step 3. Your printer is not always automatically discovered; so if your printer doesn't show up, select the "Connect Bambu Lab" option in OctoApp's login screen
+
+| Login screen in OctoApp  |
+| --- |
+|  <img height="350" alt="Screenshot_20260110_151748" src="https://github.com/user-attachments/assets/050207fe-0004-4056-81dd-f379ea2f079e" /> |
+
+
+### 2. Entering IP address
+After selecting `Connect Bambu Lab`, you are prompted to enter your printer's [IP](#what-is-a-ip). You can find your printer's IP address on the display of your printer in the network settings.
+
+
+| IP address in printer network settings |  Input in OctoApp  |
+|-------|-----|
+|  <img height="350" src="https://github.com/user-attachments/assets/865006c4-3132-4859-a2f9-89f74eb8b0a9" /> |  <img height="350" alt="Screenshot_20260110_154643" src="https://github.com/user-attachments/assets/1e1d2e4d-7dbd-4174-9403-9e7005d33fc3" />|
+
+### 3. Connection checks
+OctoApp will now attempt to connect to your Bambu Lab. If the provided information is correct, this will just continue on it's own. If something goes wrong, please double check your input from step 2. and follow the troubleshooting steps on screen and then check the [troubleshooting instructions](#troubleshooting).
+
+Sometimes Bambu Lab printers reject the initial connection attempt from OctoApp. Make sure to retry a few times. During login, OctoApp doesn't automatically reattempt the connection.
+
+| Connection checks | Failed connection attempt |
+| --- | --- |
+| <img height="350" alt="Screenshot_20260110_154650" src="https://github.com/user-attachments/assets/f8285595-bee3-4ea1-98e2-ee5851f4f54d" />| <img height="350" alt="Screenshot_20260110_154837" src="https://github.com/user-attachments/assets/a22e5db3-68f1-4bff-b783-cd9cc15d5ddc" /> |
+
+### 4. Enter credentials
+
+Once connected to your Bambu Lab printer, OctoApp will ask you to provide the "LAN access code" and "Printer serial number". Both values can be found in the settings of your printer.
+
+- To obtain the "LAN access code" open the "LAN Only Mode" settings and activate it. On most Bambu printers the "LAN Only Mode" can be disabled again after OctoApp is connected. The "LAN access code" is usually a number like 42243108.
+- To obtain the "Printer serial number" go to the "Device settings" on your printer. The serial number is a lengthy combination of letters and number. 
+
+| LAN access code | Printer serial number | Input in OctoApp |
+| --- | --- | --- |
+| <img height="350" alt="Screenshot_20260110_154650" src="https://github.com/user-attachments/assets/a76e1683-06be-4a90-897c-fac023ef5d47" />| <img height="350" alt="Screenshot_20260110_154837" src="https://github.com/user-attachments/assets/58ab86e8-3885-468f-b378-dddf2259faad" /> | <img height="350" alt="Screenshot_20260110_155954" src="https://github.com/user-attachments/assets/be6da621-6231-4d69-a966-a8cb6c6068ef" /> |
+
+Please make sure both values are correct and have no typos!
+
+
+
+### 5. Enabling Dev Mode (newer firmwares only)
+
+The app might prompt you to enable the "Dev Mode" on your printer. Without this setting enabled OctoApp can read your printers status but can't make alterations like starting or pausing a print. The "Dev Mode" was introduced to discourage usage of 3rd party solutions like OctoApp with your printer. Bambu Lab argues it increases the security, but your printer is only available in your safe home network, making this argument invalid. **You can disable Dev Mode later on at any time.**
+
+### 6. Success
+You Bambu Lab printer is now connected to OctoApp. Have fun! :)
+
+| Connection ready  |
+| --- |
+| <img height="350" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
+
 
 # General knowledge
 
