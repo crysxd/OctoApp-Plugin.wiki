@@ -8,23 +8,50 @@ Depending on which printer (system) you are using, the login process is a bit di
 ### 1. Starting connection
 OctoApp supports auto-discovery of OctoPrint. If you are running e.g. an OctoPi it will automatically show up in the "Discovered on your network" section of the login screen. You can select this entry and continue with step 4. If this is not the case for you, please select the `Connect OctoPrint` option.
 
+| Login screen in OctoApp  |
+| --- |
+| <img height="400" alt="Screenshot_20260110_134629" src="https://github.com/user-attachments/assets/04df7149-0687-4f89-a021-901a76c6f06f" />|
+
+
 ### 2. Entering IP address or hostname
 After selecting `Connect OctoPrint`, you are prompted to enter your printer's [URL](#what-is-a-url). You can open OctoPrint in your browser and copy it from the address bar. Make sure to copy everything before the first `/` (unless you have your OctoPrint running at a subpath). If you see numbers after a `:`, this is the port number. Make sure to include it! Hit `Continue`.
 
-|  | |     |
+| Browser window with IP address as URL | Browser window with hostname as URL |  Input in OctoApp  |
 |-------|-----|-------|
-| <img width="1110" height="820" alt="Screenshot 2026-01-10 at 13 34 13" src="https://github.com/user-attachments/assets/ed278977-01b8-43d0-93ec-dbc8ab5d62f0" /> | <img width="1110" height="820" alt="Screenshot 2026-01-10 at 13 39 20" src="https://github.com/user-attachments/assets/bc58edef-f4da-433e-b5ca-1086dc39190e" />  | New York |
+| <img height="400" alt="Screenshot 2026-01-10 at 13 34 13" src="https://github.com/user-attachments/assets/ed278977-01b8-43d0-93ec-dbc8ab5d62f0" /> | <img height="400"  alt="Screenshot 2026-01-10 at 13 39 20" src="https://github.com/user-attachments/assets/bc58edef-f4da-433e-b5ca-1086dc39190e" />  | <img height="400" alt="Screenshot_20260110_134722" src="https://github.com/user-attachments/assets/43db93ed-351a-41d9-9dee-44279f78cc58" /> |
+
+> [!WARNING]  
+> Android has sometimes issues connecting to .local domains. If you usually access your printer via octopi.local or similar, it's adviced to use the printer's IP address. Please see [here](#3-octopilocal-and-other-local-addresses) for more info
 
 
 
 ### 3. Connection checks
 OctoApp will now attempt to connect to your printer. If the provided information is correct, this will just continue on it's own. If something goes wrong, please double check your input from step 2. and follow the troubleshooting steps on screen and then check the [troubleshooting instructions](#troubleshooting).
 
+| Connection checks  | Failed connection attempt |
+| --- | --- |
+|<img  height="400" alt="Screenshot_20260110_134828" src="https://github.com/user-attachments/assets/aa528117-9dcc-4e88-a172-9a09d1f552ca" />|  <img  height="400" alt="Screenshot_20260110_135056" src="https://github.com/user-attachments/assets/aaad1f83-eef2-453e-9a52-f6c56bc3454a" /> |
+
+
 ### 4. Grant access
-OctoPrint requires confirmation to allow access from OctoApp. When you see the below screen in the app, open OctoPrint in your browser and confirm the access request
+OctoPrint requires confirmation to allow access from OctoApp. When you see the below screen in the app, open OctoPrint in your browser and confirm the access request by clicking `Allow`.
+
+| OctoApp waiting for access  | Access request in OctoPrint webinterface |
+| --- | --- |
+| <img  height="400" alt="Screenshot_20260110_134832" src="https://github.com/user-attachments/assets/ee67add4-8922-433a-a5cc-cff644b05672" /> |  <img height="400" alt="Screenshot 2026-01-10 at 13 53 23" src="https://github.com/user-attachments/assets/7cc39da4-082a-4ea1-af16-c11b7c99bcbb" /> |
+
+> [!TIP]  
+> If you don't see the access request, make sure to have the OctoPrint webinterface open before starting the login flow in OctoApp or try to reload the webinterface when the access request should appear.
+
 
 ### 5. Success
 OctoPrint is now connected to OctoApp. Have fun! :)
+
+| Connection ready  |
+| --- |
+| <img height="400" alt="Screenshot_20260110_135531" src="https://github.com/user-attachments/assets/5652e56b-5ced-4caf-a3be-b917b50bb5bd" />| 
+
+
 
 ## Klipper / Mainsail / Fluidd / Moonraker
 
@@ -49,8 +76,8 @@ An IP address is a network address that is needed to connect to another device o
 ## What is a host name?
 A host name is a reference to a device on the network. Hostnames can be resolved to an IP address via your router or by asking every device in the network if they are referred by a certain hostname (mDNS "zero conf networking").
 
-## What is a host name?
-A host name is a reference to a device on the network. Hostnames can be resolved to an IP address via your router or by asking every device in the network if they are referred by a certain hostname (mDNS "zero conf networking").
+## What is a port number?
+Each network device has 65000 "ports" that can be used to connect to a specific application on this network device. Some printer webinterfaces might not run on the standard HTTP port 80 (443 for HTTPS) in which case you need to specify the port number.
 
 ## What is a URL?
 ### Manually resolve a hostname
@@ -60,6 +87,15 @@ A URL is a "link" to a resource on the network. It consists of 4 parts:
 - [IP address](#what-is-an-ip-address) or [hostname](#what-is-a-host-name).
 - Port (e.g. `80` or `5000`). OctoApp will assume `80` for `http://` and `443` for `https://` if not specified.
 - Path (e.g. `/printer`). This is optional and will default to `/` if not specified.
+
+Examples:
+
+- `http://octopi.local:80`: Protocol HTTP, hostname `octopi.local`, port 80
+- `http://octopi.local:5000`: Protocol HTTP, hostname `octopi.local`, port 5000
+- `octopi.local:5000`: Protocol HTTP (implied), hostname `octopi.local`, port 5000
+- `octopi.local`: Protocol HTTP (implied), hostname `octopi.local`, port 80 (implied)
+- `octopi.local/printer`: Protocol HTTP (implied), hostname `octopi.local`, port 80 (implied), path `/printer`
+
 
 # Troubleshooting
 
