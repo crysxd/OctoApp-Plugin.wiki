@@ -153,7 +153,7 @@ An IP address is a network address that is needed to connect to another device o
 ## What is a host name?
 A host name is a reference to a device on the network. Hostnames can be resolved to an IP address via your router or by asking every device in the network if they are referred by a certain hostname (mDNS "zero conf networking").
 
-###Manually resolve a hostname
+### Manually resolve a hostname
 
 You can manually resolve a hostname to an IP address on your Windows PC, Mac or Linux machine. Simply open a console / terminal window:
 
@@ -189,6 +189,7 @@ Examples:
 
 # Troubleshooting
 
+
 Please work off the following checklist with the most common issues:
 
 ## 1. Follow troubleshooting steps in the app
@@ -217,5 +218,9 @@ For OctoPrint, Klipper (Mainsail, Fluidd, Moonraker) and Elegoo Centauri: Open t
 If you use a reverse proxy please make sure web socket connections are properly upgraded. By default, this is not the case and prevents OctoApp from connecting. The OctoPrint documentation has (sample configurations)[https://community.octoprint.org/t/reverse-proxy-configuration/1107#configuration-examples-2] for common reverse proxy setups. You can also ask ChatGPT to check your config and to enabled websocket upgrades.
 
 ## Still no luck?
+
+> [!TIP]  
+> ChatGPT is very good at troubleshooting. Tell ChatGPT which printer and printer system you have (e.g. OctoPrint or Klipper) and that you want to connect OctoApp but encounter an issue. Add the error message you get as well as what URL you entered in OctoApp.
+
 
 Please make sure to go through all steps above to rule out any user error. If you are certain everything is correct and it should work, try to connect in the app one more time but keep the "Need help?" button pressed for 2 seconds. This will trigger a "Feedback" dialog, make sure to include logs, describe your issue and send! I will get back to you usually within 24 hours.
