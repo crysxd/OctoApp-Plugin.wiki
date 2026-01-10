@@ -1,5 +1,3 @@
-# App login
-
 Depending on which printer (system) you are using, the login process is a bit different. Please make sure to follow the steps for your printer system
 
 
