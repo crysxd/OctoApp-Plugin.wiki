@@ -72,7 +72,7 @@ WebRTC does not have a standardized handshake to begin the connection, so OctoAp
 | Android  | ✅ | Since app version 2.1 |  
 | iOS  | ✅ | Since app version 2.1 |  
 
-## iFrame webcam
+## iFrame / Webpage webcam
 OctoApp supports showing a webpage in the app that contains the webcam image. This allows you to basically use any webcam solution that can be viewed in a browser. You can configure the webcam as any webcam type in OctoPrint, Mainsail or Fluidd. The URL should point to a HTML document that shows the webcam covering the entire webpage. Make sure to append `?octoAppIframe&octoAppVideoWidth=1280&octoAppVideoHeight=720` to the URL. Replace the values for width and height to allow OctoApp to poperly lay out the webcam in the app's UI. The absolute numbers don't matter, but the aspect ratio must be correct.
 
 |  Platform | Supported | Comment | 
