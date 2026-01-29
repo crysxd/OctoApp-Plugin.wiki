@@ -4,6 +4,8 @@ The Companion Plugin is 100% optional and only required for notifications and Li
 
 > [!NOTE]  
 > Support for Elegoo Centauri was added with OctoApp 3.0
+> [!NOTE]  
+> Support for Elegoo Centauri was added with OctoApp 3.0
 
 1. Prepare the Raspberry
 - Open an SSH connection (learn more [here](https://docs.vorondesign.com/build/software/ssh.html))
