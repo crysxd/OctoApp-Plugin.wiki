@@ -3,10 +3,7 @@ If you use OctoApp with a BambuLab printer, you need to install the Companion pl
 The Companion Plugin is 100% optional and only required for notifications and Live Activities.
 
 > [!NOTE]  
-> Support for BambuLab was added with OctoApp 3.0
-
-> [!NOTE]  
-> The RTSP webcams of the X and H series as well as the P2S are not supported in the app, but for OctoApp on Android you can use [this workaround](#workaround-for-rtsp-cameras-with-octoapp-for-android) when configuring the Companion via Docker
+> The RTSP webcams of the X and H series as well as the P2S are not supported in the app, but for OctoApp on Android you can use [this workaround](#[workaround-for-rtsp-cameras-with-octoapp-for-android](https://github.com/crysxd/OctoApp-Plugin/wiki/Webcam-configuration#bambu-lab-x-h-and-p2-android-only)) when configuring the Companion via Docker
 
 1. Prepare the Raspberry
 - Open an SSH connection (learn more [here](https://docs.vorondesign.com/build/software/ssh.html))
