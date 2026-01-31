@@ -132,3 +132,40 @@ Similar to example C, the URL used to communicate with your printer is used to c
 (requires OctoApp 2.3.24 or newer)
 
 As is an incomplete URL and OctoApp will use the parts from the URL that is used to communicate with your printer to complete it. In our example this would result in `http://printer.local:7777/webcam/?action=stream` but because of the `&octoAppPortOverride=8080` the app will change the URL to `http://printer.local:8080/webcam/?action=stream`. Note that the `/printer/` part of the URL used to communicate with your printer was removed because the webcam URL starts with a `/`, so it's treated as an absolute path from the server root.
+
+
+## Known webcam configurations for printers
+Below you find a list with printer models and known webcam configurations
+
+
+#### Creality K2
+The K2 uses a WebRTC webcam. You can add it in OctoApp by pressing the settings icon above the webcam > Manage webcams > Add webcam. Select the new webcam and change the type to "Webpage". Set the URL to `http://%ACTIVE_HOST%:8000?octoAppIframe&octoAppVideoWidth=1280&octoAppVideoHeight=720`. The webcam should now be shown. Limitation: This setup does not support data saver and notification / widget snapshots as no snapshot URL is configured
+
+
+#### Bambu Lab X, H and P2 (Android only)
+
+The RTSP streams of the X, H and P2 series printers are not supported by the native video player component but you can use [bambux1cstreamer](https://github.com/ptbsare/bambux1cstreamer) to convert the stream of the printer to a format OctoApp on Android can use. This workaround is not applicable for OctoApp on iOS.
+
+It is recommended to set up the [OctoApp Companion via Docker](https://github.com/crysxd/OctoApp-Plugin/wiki/Installation-with-Docker) for this workaround. Configure the OctoApp Companion as described in Docker Compose and add this service to your `docker-compose.yml`:
+
+```
+bambu_rtsp_streamer:
+    image: [ghcr.io/ptbsare/bambux1cstreamer:latest](http://ghcr.io/ptbsare/bambux1cstreamer:latest)
+    restart: unless-stopped
+    ports:
+      - "8554:8554"
+      # Disabled WebRTC ports as they don't seem to work anyway
+      #- "33003:33003"
+      #- "33005-33099:33005-33099/udp"
+
+    environment:
+      - RTSP_URL=rtsps://bblp:{{accessCode}}@{{printerIp}}/streaming/live/1
+```
+
+Make sure to replace `{{accessCode}}` with your printer's LAN Access Code and `{{printerIp}}`
+
+In OctoApp, go to main menu > Settings > Edit (your Bambu printer) > Manage Webcams > Add webcam. Configure the new webcam as:
+- Type: `RTSP`
+- Stream URL: `rtsp://{{pi ip address}}:8554/stream` (replace {{pi ip address}} with the IP of the Pi you are running the Companion and x1cstreamer on)
+
+OctoApp will now show the webcam in the app, but will not be able to use snapshots e.g. in widgets or notifications.
