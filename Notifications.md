@@ -52,7 +52,7 @@ The `OCTOAPP_NOTIFY` can't be called from a macro on Klipper, it must be part of
 The `OCTOAPP_NOTIFY` command does not work in Klipper macros out of the box. The reason is that the plugin detects the command in printed files. You can use the alternate command `OCTOAPP_NOTIFY_STATUS` after adding the below macros to your setup. This command will work when placed in files and when called from macros.
 
 > [!NOTE]  
-This requires the OctoApp Plugin 2.1.13 or newer
+This requires the OctoApp Plugin 2.1.13 or newer. The DETAIL parameter requires OctoApp Plugin 3.1.0 or newer
 
 ```
 [gcode_macro _OCTOAPP_STATUS]
@@ -63,11 +63,12 @@ gcode:
 description: Send a notification with a custom message and CPU time
 gcode:
     {% set message = params.MESSAGE|default("") %}
+    {% set detail = params.DETAIL|default("") %}
     {% set cpu_time = printer["system_stats"].cputime %}
-    {% set final_message =  message ~ "~~~" ~ cpu_time %}
+    {% set final_message = message ~ "|||" ~ detail ~ "~~~" ~ cpu_time %}
     
     SET_GCODE_VARIABLE MACRO=_OCTOAPP_STATUS VARIABLE=notify_message VALUE="'{ final_message }'"
 ```
 
 After the above macros are added you can use this command to send notifications to the app!
-```OCTOAPP_NOTIFY_STATUS MESSAGE=Hello World!```
+```OCTOAPP_NOTIFY_STATUS MESSAGE=Hello! DETAIL=Test```
