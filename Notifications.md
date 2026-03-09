@@ -71,4 +71,4 @@ gcode:
 ```
 
 After the above macros are added you can use this command to send notifications to the app with
-```OCTOAPP_NOTIFY_STATUS MESSAGE=Hello! DETAIL=Test```! DETAIL is optional and will default to your printer's name.
+```OCTOAPP_NOTIFY_STATUS MESSAGE=Hello! DETAIL=Test```! `DETAIL` is optional and will default to your printer's name.
